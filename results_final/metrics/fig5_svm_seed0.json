@@ -1,0 +1,258 @@
+{
+  "tag": "seed0",
+  "epoch": 100,
+  "rows": [
+    {
+      "n_neurons": 10,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.29025666666666666,
+      "dprime": 0.9190000995077963
+    },
+    {
+      "n_neurons": 10,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.29140333333333335,
+      "dprime": 0.9298394325994547
+    },
+    {
+      "n_neurons": 10,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.2855083333333333,
+      "dprime": 0.8843416733456907
+    },
+    {
+      "n_neurons": 10,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.2863576666666667,
+      "dprime": 0.8965343861194114
+    },
+    {
+      "n_neurons": 10,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.2924753333333333,
+      "dprime": 0.9066227301115267
+    },
+    {
+      "n_neurons": 10,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.29215233333333335,
+      "dprime": 0.9179348487624498
+    },
+    {
+      "n_neurons": 50,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.4993456666666667,
+      "dprime": 1.371259398956403
+    },
+    {
+      "n_neurons": 50,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.505096,
+      "dprime": 1.4119050550924124
+    },
+    {
+      "n_neurons": 50,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.5042763333333333,
+      "dprime": 1.3709200225401184
+    },
+    {
+      "n_neurons": 50,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.510225,
+      "dprime": 1.4185205261754206
+    },
+    {
+      "n_neurons": 50,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.49555166666666667,
+      "dprime": 1.335316179711322
+    },
+    {
+      "n_neurons": 50,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.500937,
+      "dprime": 1.3767679988964285
+    },
+    {
+      "n_neurons": 100,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.581732,
+      "dprime": 1.5745451643839803
+    },
+    {
+      "n_neurons": 100,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.5938046666666666,
+      "dprime": 1.6434879127642836
+    },
+    {
+      "n_neurons": 100,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.5764953333333334,
+      "dprime": 1.5744770461094584
+    },
+    {
+      "n_neurons": 100,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.5873066666666666,
+      "dprime": 1.6409133868593428
+    },
+    {
+      "n_neurons": 100,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.5798826666666667,
+      "dprime": 1.5298739915586892
+    },
+    {
+      "n_neurons": 100,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.5899773333333334,
+      "dprime": 1.5955349203425064
+    },
+    {
+      "n_neurons": 150,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.6257956666666666,
+      "dprime": 1.7037992918596772
+    },
+    {
+      "n_neurons": 150,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.6411276666666667,
+      "dprime": 1.7928340178543223
+    },
+    {
+      "n_neurons": 150,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.6223653333333333,
+      "dprime": 1.6868018625334624
+    },
+    {
+      "n_neurons": 150,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.6375883333333333,
+      "dprime": 1.771779376534986
+    },
+    {
+      "n_neurons": 150,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.619275,
+      "dprime": 1.6955918520333988
+    },
+    {
+      "n_neurons": 150,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.6337876666666666,
+      "dprime": 1.7811945891128211
+    },
+    {
+      "n_neurons": 200,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.6432343333333334,
+      "dprime": 1.7527625494270065
+    },
+    {
+      "n_neurons": 200,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.660742,
+      "dprime": 1.8515940340599104
+    },
+    {
+      "n_neurons": 200,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.6445996666666667,
+      "dprime": 1.7506856922898657
+    },
+    {
+      "n_neurons": 200,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.6626896666666666,
+      "dprime": 1.8536766003834206
+    },
+    {
+      "n_neurons": 200,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.6466536666666667,
+      "dprime": 1.7537915469831886
+    },
+    {
+      "n_neurons": 200,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.664512,
+      "dprime": 1.856933195533842
+    },
+    {
+      "n_neurons": 250,
+      "subset": 0,
+      "condition": "correlated",
+      "accuracy": 0.6580223333333334,
+      "dprime": 1.800436525773108
+    },
+    {
+      "n_neurons": 250,
+      "subset": 0,
+      "condition": "shuffled",
+      "accuracy": 0.6786086666666666,
+      "dprime": 1.9175646887117381
+    },
+    {
+      "n_neurons": 250,
+      "subset": 1,
+      "condition": "correlated",
+      "accuracy": 0.657593,
+      "dprime": 1.8023181352188815
+    },
+    {
+      "n_neurons": 250,
+      "subset": 1,
+      "condition": "shuffled",
+      "accuracy": 0.6775313333333334,
+      "dprime": 1.9164027159970503
+    },
+    {
+      "n_neurons": 250,
+      "subset": 2,
+      "condition": "correlated",
+      "accuracy": 0.658131,
+      "dprime": 1.8025929744640359
+    },
+    {
+      "n_neurons": 250,
+      "subset": 2,
+      "condition": "shuffled",
+      "accuracy": 0.678283,
+      "dprime": 1.918674496477114
+    }
+  ]
+}

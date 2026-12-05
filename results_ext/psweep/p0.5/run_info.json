@@ -1,0 +1,8 @@
+{
+  "stage": "information",
+  "seeds": [
+    0
+  ],
+  "seconds": 30.06772518157959,
+  "device": "cuda:0 (NVIDIA GeForce RTX 2080 Ti, sm_75)"
+}

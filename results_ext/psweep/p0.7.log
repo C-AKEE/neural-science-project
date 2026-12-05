@@ -1,0 +1,35 @@
+device: cuda:0 (NVIDIA GeForce RTX 2080 Ti, sm_75)
+output: /root/work/dropout_repro/results_ext/psweep/p0.7
+[load_model] keep_prob FORCED to 0.7 at sampling time (weights were trained at 0.5); this is an inference-time mask-density change, not a retrain
+[load_model] WARNING: last.pt was trained with model.dropout_mode='classic' but the config says 'inverted'; using the checkpoint's value (pass --dropout-mode classic to silence this).
+[information] dropout convention in use: classic (keep_prob=0.7)
+[information] seed0: epoch 100 (last.pt), 50 stimuli x 200 trials x 20 neurons on cuda
+[information] collected 20/50 images
+[information] collected 40/50 images
+[information] collected 50/50 images
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.7/metrics/information_summary_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.7/metrics/information_IN_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.7/metrics/information_saturation_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.7/metrics/information_alpha_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.7/metrics/information_phase_seed0.csv (from variability_seed0.npz)
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+[figures] figI0_phase_diagram.png / .pdf
+[figures] figI1_bits_by_layer.png / .pdf
+[figures] figI2_I_vs_N.png / .pdf
+[figures] figI3_collapse.png / .pdf
+[figI3] 2 point(s) sit on log2 K and were drawn open: the collapse ratio there measures the ceiling, not the correlations
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+[figures] figI6_subset_types.png / .pdf
+[figures] figI4_alpha_sweep.png / .pdf
+
+[information] note: the continuous-S reference (I_gauss) is above the stimulus ceiling log2(K)=5.64 bit in 5/5 layers -- expected, it is a loose upper bound and is reported as a diagnostic only.
+            The headline `I` uses the bounded mixture estimator and cannot exceed log2 K.
+  L2: I=5.614 bit  shuffled=5.610  dI_model=-0.000  I_dec=5.629  I_gauss=20.9  c_bar=0.015  c_eff=+0.09  kappa=0.07 [at ceiling: dI unidentifiable]
+  L3: I=5.251 bit  shuffled=5.252  dI_model=+0.000  I_dec=5.366  I_gauss=15.3  c_bar=0.008  c_eff=+0.05  kappa=0.05 [at ceiling: dI unidentifiable]
+  L4: I=5.173 bit  shuffled=5.173  dI_model=+0.001  I_dec=5.398  I_gauss=14.5  c_bar=0.005  c_eff=-0.02  kappa=0.06
+  L5: I=4.234 bit  shuffled=4.232  dI_model=+0.001  I_dec=4.940  I_gauss=12.7  c_bar=0.003  c_eff=+0.01  kappa=0.05
+  L6: I=5.045 bit  shuffled=5.017  dI_model=+0.004  I_dec=5.246  I_gauss=11.5  c_bar=0.033  c_eff=+0.27  kappa=0.17
+
+finished in 0.5 min

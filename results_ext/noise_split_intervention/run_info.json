@@ -1,0 +1,37 @@
+{
+  "device": "cuda",
+  "images": 2000,
+  "calibration_trials": 40,
+  "evaluation_trials": 40,
+  "splits": 2,
+  "alphas": [
+    0.0,
+    0.5,
+    0.75,
+    1.0,
+    1.25
+  ],
+  "conditions": [
+    "scaled_0",
+    "scaled_0.5",
+    "scaled_0.75",
+    "scaled_1",
+    "scaled_1.25",
+    "trial_shuffled"
+  ],
+  "checks": {
+    "seed0_p60": {
+      "max_marginal_mean_error_after_shuffle": 3.814697265625e-06
+    },
+    "seed0_p70": {
+      "max_marginal_mean_error_after_shuffle": 4.76837158203125e-06
+    },
+    "seed1_p60": {
+      "max_marginal_mean_error_after_shuffle": 3.814697265625e-06
+    },
+    "seed1_p70": {
+      "max_marginal_mean_error_after_shuffle": 3.814697265625e-06
+    }
+  },
+  "csv": "C:\\Users\\shu18\\Desktop\\\u795e\u7ecf\u79d1\u5b66\u5bfc\u8bba\\\u9879\u76ee\\dropout_repro_work\\dropout_repro\\results_ext\\noise_split_intervention\\split_noise_intervention.csv"
+}

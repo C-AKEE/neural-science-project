@@ -1,0 +1,8 @@
+{
+  "stage": "decoding",
+  "seeds": [
+    0
+  ],
+  "seconds": 746.6131429672241,
+  "device": "cuda:0 (NVIDIA GeForce RTX 4060 Laptop GPU, sm_89)"
+}

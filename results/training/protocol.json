@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "keeps": [
+    0.6,
+    0.7
+  ],
+  "epochs": 100,
+  "selection": "highest validation accuracy; earliest tie",
+  "batch_size": 32,
+  "split_sha256": "ade6eefe8122d5388b7edbc4f05786273112704ecccf50fc541b3b85fe6bfc74",
+  "data": "official train 45000/5000; test only after all ten weights locked"
+}

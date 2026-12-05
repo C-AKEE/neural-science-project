@@ -1,0 +1,19 @@
+﻿archive,layer,sigma,contrast,delta_balanced_accuracy,ci95_low,ci95_high,n_images
+activations_large_stratified,L4,0.5,task_aligned - orthogonal,-0.038548,-0.04373805000000001,-0.033292974999999995,1000
+activations_large_stratified,L4,0.5,task_aligned - isotropic,-0.03390800000000001,-0.038567300000000006,-0.029518175000000015,1000
+activations_large_stratified,L4,0.5,orthogonal - isotropic,0.00464,0.0037169750000000017,0.0056031,1000
+activations_large_stratified,L4,1.0,task_aligned - orthogonal,-0.084442,-0.09335852499999998,-0.07513530000000002,1000
+activations_large_stratified,L4,1.0,task_aligned - isotropic,-0.070544,-0.077954275,-0.06335882499999998,1000
+activations_large_stratified,L4,1.0,orthogonal - isotropic,0.013897999999999999,0.012019949999999995,0.015859449999999997,1000
+activations_large_stratified,L4,2.0,task_aligned - orthogonal,-0.101254,-0.11057389999999997,-0.09272362500000002,1000
+activations_large_stratified,L4,2.0,task_aligned - isotropic,-0.075417,-0.081933825,-0.069444875,1000
+activations_large_stratified,L4,2.0,orthogonal - isotropic,0.025837,0.023094474999999996,0.028546699999999994,1000
+activations_large_stratified,L6,0.5,task_aligned - orthogonal,-0.081631,-0.08730979999999999,-0.07536625,1000
+activations_large_stratified,L6,0.5,task_aligned - isotropic,-0.071258,-0.07689845000000001,-0.06608760000000001,1000
+activations_large_stratified,L6,0.5,orthogonal - isotropic,0.010372999999999997,0.0092237,0.011618024999999999,1000
+activations_large_stratified,L6,1.0,task_aligned - orthogonal,-0.160833,-0.17062435000000004,-0.1514849,1000
+activations_large_stratified,L6,1.0,task_aligned - isotropic,-0.13147499999999998,-0.13943807499999997,-0.12357785,1000
+activations_large_stratified,L6,1.0,orthogonal - isotropic,0.029357999999999995,0.027043,0.031812225,1000
+activations_large_stratified,L6,2.0,task_aligned - orthogonal,-0.189193,-0.19911225000000002,-0.17913672499999997,1000
+activations_large_stratified,L6,2.0,task_aligned - isotropic,-0.135514,-0.1426327,-0.12806650000000003,1000
+activations_large_stratified,L6,2.0,orthogonal - isotropic,0.05367899999999999,0.050397649999999995,0.05684612499999999,1000

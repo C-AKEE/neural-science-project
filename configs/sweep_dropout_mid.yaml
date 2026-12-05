@@ -1,0 +1,13 @@
+base: default.yaml
+output: results_ext/sweep_dropout_mid
+analyze:
+  n_images: 50
+  n_trials: 300
+  chunk: 100
+  information: true
+  info_neurons: 20
+  info_trials: 200
+  info_chunk: 100
+variants:
+  p60: {data: {batch_size: 32}, model: {keep_prob: 0.6, dropout_mode: classic}}
+  p70: {data: {batch_size: 32}, model: {keep_prob: 0.7, dropout_mode: classic}}

@@ -1,0 +1,9 @@
+{
+  "stage": "train",
+  "seeds": [
+    3,
+    4
+  ],
+  "seconds": 4089.6768910884857,
+  "device": "cuda:0 (NVIDIA GeForce RTX 4060 Laptop GPU, sm_89)"
+}

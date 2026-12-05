@@ -1,0 +1,81 @@
+{
+  "models": {
+    "seed0_p60": {
+      "epoch": 100,
+      "val_acc": 0.8848,
+      "sha256": "f0656c4b252be5ae909a5e2f423679ba88497d88dd45cf7dded266a7c2a8e30a",
+      "test_acc": 0.8717
+    },
+    "seed0_p70": {
+      "epoch": 98,
+      "val_acc": 0.897,
+      "sha256": "b46f628e85542549c51f2bd9e02728060d9e1de9e6710894d3f82cce52adbf16",
+      "test_acc": 0.889
+    },
+    "seed1_p60": {
+      "epoch": 100,
+      "val_acc": 0.8816,
+      "sha256": "164b33251732cb0c6c283192db99d83b9f2aa518d0f1fb21e7a88c6ee5378337",
+      "test_acc": 0.8764
+    },
+    "seed1_p70": {
+      "epoch": 100,
+      "val_acc": 0.8976,
+      "sha256": "5aef6fddf3be4eb30cb7b80a643d835576d16382171b4f62e3af5778de06ecf0",
+      "test_acc": 0.8885
+    },
+    "seed2_p60": {
+      "epoch": 90,
+      "val_acc": 0.8842,
+      "sha256": "3327d936d7bee493baa3a3a4e0c421afce4dd4af816c041260d22e2c2920b737",
+      "test_acc": 0.8737
+    },
+    "seed2_p70": {
+      "epoch": 96,
+      "val_acc": 0.8952,
+      "sha256": "0678ad395304ecb166b388ab06ba0cbf90803ac43c24586877dbbe00b82e547a",
+      "test_acc": 0.8868
+    },
+    "seed3_p60": {
+      "epoch": 94,
+      "val_acc": 0.8812,
+      "sha256": "65b23c34a9c45d2c33562373b6b072d23bf8fd0568d108f178e16c9e2b58ab26",
+      "test_acc": 0.8769
+    },
+    "seed3_p70": {
+      "epoch": 97,
+      "val_acc": 0.896,
+      "sha256": "c2d77a9ab1e9405ce29eb60c1eb6f48591dc4937619c26199c72b06a4a168893",
+      "test_acc": 0.8863
+    },
+    "seed4_p60": {
+      "epoch": 92,
+      "val_acc": 0.8842,
+      "sha256": "cb0c363587d313adc2d4d9c3e3c70283ac89f8767dc5c425a7e1e6df8353336e",
+      "test_acc": 0.8702
+    },
+    "seed4_p70": {
+      "epoch": 91,
+      "val_acc": 0.8952,
+      "sha256": "552433513c05638efc0ea116ec30042c072563a7da5d99b15f5cdb80b70abbb1",
+      "test_acc": 0.8877
+    }
+  },
+  "paired_delta_p70_minus_p60": [
+    0.017299999999999982,
+    0.0121,
+    0.0131,
+    0.009399999999999964,
+    0.01750000000000007
+  ],
+  "mean": [
+    0.87378,
+    0.88766
+  ],
+  "sd": [
+    0.0029046514420838824,
+    0.0011282730166054637
+  ],
+  "paired_mean": 0.013880000000000003,
+  "paired_sd": 0.0034874059127093563
+}

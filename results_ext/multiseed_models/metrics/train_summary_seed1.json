@@ -1,0 +1,13 @@
+{
+  "tag": "seed1",
+  "seed": 1,
+  "epochs": 100,
+  "final_test_acc": 0.8599,
+  "best_test_acc": 0.8675,
+  "n_parameters": 1187274,
+  "decorr": null,
+  "snapshots": [
+    100
+  ],
+  "device": "cuda"
+}

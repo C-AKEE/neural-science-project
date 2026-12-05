@@ -1,0 +1,57 @@
+# D6 - does the dropout rate move the information, or only the accuracy?
+#
+#   python run_pipeline.py sweep --config configs/sweep_dropout.yaml \
+#          --device cuda --seeds 0
+#
+# The paper fixes keep_prob = 0.5 and says nothing about how sensitive the
+# variability structure is to it; this recipe is the only way to see the
+# dependence, because you cannot interpolate it from a single trained model.
+#
+# `information: true` adds a light readout per variant (I, ΔI, c_eff on L6), so
+# the table answers "more dropout -> less correlated noise -> more bits?" rather
+# than only "which recipe scores higher".
+#
+# Expect: increasing p (keeping more units) raises Fano ≈ (1-p)/p and changes
+# ||w||, so Fano and ΔI should move in the same direction if the geometry story
+# holds.  If they move in opposite directions, that is a real result too.
+#
+# Why 100 epochs and not 40: c_eff is strongly training-time dependent -- D6
+# measured 4.57 at epoch 10 and 0.45 at epoch 100 on this very network.  Stopping
+# the variants at 40 epochs would compare them at a point where training has not
+# settled, and the ordering across p could differ from the epoch-100 ordering.
+# If you only want a quick look, run the inference-time version instead (same
+# weights, different mask density), which needs no training at all:
+#
+#   python run_pipeline.py information --device cuda --seeds 0 \
+#       --info-source results_final --mc-keep-prob 0.7 --out results_ext/p70
+base: default.yaml
+output: results_ext/sweep_dropout
+
+# Sizing note (measured, not guessed).  The old block used 20 images x 60 trials
+# x 24 neurons: with 20 stimuli the ceiling is log2 20 = 4.32 bit and that
+# configuration already sat at 3.76 bit (87%), so `dI_model` came out at
+# +0.004 bit -- a saturated readout cannot see a difference.  50 images x 200
+# trials x 20 neurons puts L6 at ~3.5/5.64 = 62% of its ceiling, which is the
+# usable range; c_eff is then measured on the same mask as the barcode above.
+analyze:
+  n_images: 50
+  n_trials: 300
+  chunk: 100
+  information: true
+  info_neurons: 20
+  info_trials: 200
+  info_chunk: 100
+
+# Two variants, not three.  p = 0.5 is already trained (results_final, same seed,
+# same code path), so it is the reference; what is missing is the two ends, and
+# they maximise the contrast.  Three variants would spend an hour re-deriving a
+# number we already have.
+#
+# What the mask-only sweep (`tools/run_psweep.sh`) already showed: at fixed
+# weights, going p = 0.5 -> 0.8 collapses relative variability 7.5x but moves
+# c_eff only 1.3x (0.209 -> 0.268, and upward).  So the mask alone is a gain
+# knob, not a geometry knob.  These two runs test the remaining hypothesis:
+# that the weights adapt to the mask and move the geometry that way.
+variants:
+  p40: {data: {batch_size: 32}, model: {keep_prob: 0.4, dropout_mode: classic}}
+  p80: {data: {batch_size: 32}, model: {keep_prob: 0.8, dropout_mode: classic}}

@@ -1,0 +1,34 @@
+device: cuda:0 (NVIDIA GeForce RTX 2080 Ti, sm_75)
+output: /root/work/dropout_repro/results_ext/psweep/p0.5
+[load_model] keep_prob FORCED to 0.5 at sampling time (weights were trained at 0.5); this is an inference-time mask-density change, not a retrain
+[load_model] WARNING: last.pt was trained with model.dropout_mode='classic' but the config says 'inverted'; using the checkpoint's value (pass --dropout-mode classic to silence this).
+[information] dropout convention in use: classic (keep_prob=0.5)
+[information] seed0: epoch 100 (last.pt), 50 stimuli x 200 trials x 20 neurons on cuda
+[information] collected 20/50 images
+[information] collected 40/50 images
+[information] collected 50/50 images
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.5/metrics/information_summary_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.5/metrics/information_IN_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.5/metrics/information_saturation_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.5/metrics/information_alpha_seed0.csv
+[information] wrote /root/work/dropout_repro/results_ext/psweep/p0.5/metrics/information_phase_seed0.csv (from variability_seed0.npz)
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+[figures] figI0_phase_diagram.png / .pdf
+[figures] figI1_bits_by_layer.png / .pdf
+[figures] figI2_I_vs_N.png / .pdf
+[figures] figI3_collapse.png / .pdf
+[figures] figI6_subset_types.png / .pdf
+[figures] figI4_alpha_sweep.png / .pdf
+
+[information] note: the continuous-S reference (I_gauss) is above the stimulus ceiling log2(K)=5.64 bit in 5/5 layers -- expected, it is a loose upper bound and is reported as a diagnostic only.
+            The headline `I` uses the bounded mixture estimator and cannot exceed log2 K.
+  L2: I=5.440 bit  shuffled=5.412  dI_model=+0.002  I_dec=5.521  I_gauss=15.4  c_bar=0.017  c_eff=+0.10  kappa=0.07
+  L3: I=4.951 bit  shuffled=4.943  dI_model=-0.003  I_dec=5.075  I_gauss=10.7  c_bar=0.009  c_eff=+0.05  kappa=0.05
+  L4: I=4.988 bit  shuffled=4.981  dI_model=-0.001  I_dec=5.024  I_gauss=10.2  c_bar=0.005  c_eff=+0.01  kappa=0.07
+  L5: I=4.404 bit  shuffled=4.399  dI_model=-0.002  I_dec=4.694  I_gauss=9.1  c_bar=0.003  c_eff=+0.01  kappa=0.04
+  L6: I=3.771 bit  shuffled=3.740  dI_model=-0.007  I_dec=4.021  I_gauss=8.1  c_bar=0.027  c_eff=+0.21  kappa=0.24
+
+finished in 0.5 min
