@@ -107,3 +107,5 @@ python tools/hickman_split_robustness.py --workers 4
 - 模型权重、大激活档案与 Hickman 原始计数已剔除（只保留可解读的 CSV/JSON/PNG），重跑需按上文重新训练。
 - 整理结果时修正过两处影响读数的实现：`fano_classic` 在 classic 训练下直接等于 `fano`（旧实现会再乘一次 `keep_prob`）；`load_model` 从 checkpoint 读取训练时的 dropout 约定，不再按当前配置重建。相关差异均在 ±3% 内。
 - 合并前的完整目录在 `backup/dropout_repro_premerge_20261203/`。
+
+
